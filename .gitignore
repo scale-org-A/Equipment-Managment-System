@@ -1,0 +1,28 @@
+.DS_Store
+.idea
+.vscode
+
+# Environment variables
+.env
+
+# Temporary files
+COMMIT_MSG.txt
+
+# Build artifacts
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# IDE files
+*.iml
+*.swp
+*.swo
+*~
+
+# Documentation directories
+docs/*
+
+/target/
+/backend/target/
+
